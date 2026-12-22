@@ -5,10 +5,9 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="1926a2a2-2188-4131-b70d-c4fc769c7a2b" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/lavori-quinta.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/lavori-quinta.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/deploy-codespaces.md" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/sqldialects.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/sqldialects.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -29,7 +28,7 @@
     </option>
   </component>
   <component name="Git.Settings">
-    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/Pietre-inciampo" />
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
   <component name="McpProjectServerCommands">
     <commands />
@@ -119,7 +118,7 @@
     "git-widget-placeholder": "main",
     "ignore.virus.scanning.warn.message": "true",
     "junie.onboarding.icon.badge.shown": "true",
-    "last_opened_file_path": "/home/armaans/Documenti/GitHub/PHP-Docker/Pietre-inciampo/www/public",
+    "last_opened_file_path": "/home/armaans/Shared/Projects/GitHub/PHP-Docker",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.jshint": "true",
     "node.js.detected.package.tslint": "true",
@@ -145,11 +144,11 @@
       <recent name="C:\Users\70903690\Documents\GitHub\PHP-Docker\progetto-introduzione" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$" />
       <recent name="$PROJECT_DIR$/Pietre-inciampo/www/templates" />
       <recent name="$PROJECT_DIR$/Pietre-inciampo" />
       <recent name="C:\Users\Admin\Documents\GitHub\PHP-Docker\progetto-introduzione\www\public\Form-corso-lingua" />
       <recent name="C:\Users\Admin\Documents\GitHub\PHP-Docker\progetto-introduzione\www\public" />
-      <recent name="C:\Users\Admin\Documents\GitHub\PHP-Docker\progetto-tavola_pitagorica\www\public" />
     </key>
   </component>
   <component name="SharedIndexes">
@@ -202,6 +201,7 @@
       <workItem from="1794910996656" duration="50000" />
       <workItem from="1795256102219" duration="2266000" />
       <workItem from="1795511348276" duration="6579000" />
+      <workItem from="1797931153240" duration="475000" />
     </task>
     <servers />
   </component>
